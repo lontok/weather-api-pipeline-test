@@ -1,61 +1,61 @@
 zip_code,city,region,date,max_temp_f,min_temp_f,condition
-90045,Los Angeles,California,2026-12-23,59.6,42.0,Sunny
-90045,Los Angeles,California,2026-12-24,61.1,45.9,Overcast
-90045,Los Angeles,California,2026-12-25,61.8,45.1,Sunny
-10001,New York,New York,2026-12-23,58.2,40.0,Patchy rain nearby
-10001,New York,New York,2026-12-24,60.8,53.8,Light rain
-10001,New York,New York,2026-12-25,51.5,33.2,Sunny
-60601,Chicago,Illinois,2026-12-23,55.2,34.1,Light rain shower
-60601,Chicago,Illinois,2026-12-24,30.0,23.2,Blowing snow
-60601,Chicago,Illinois,2026-12-25,35.6,22.6,Sunny
-98101,Seattle,Washington,2026-12-23,40.6,35.6,Patchy rain nearby
-98101,Seattle,Washington,2026-12-24,43.2,40.9,Light rain
-98101,Seattle,Washington,2026-12-25,46.7,38.5,Patchy rain nearby
-33101,Miami,Florida,2026-12-23,79.5,75.6,Patchy rain nearby
-33101,Miami,Florida,2026-12-24,81.5,77.0,Patchy rain nearby
-33101,Miami,Florida,2026-12-25,74.0,59.1,Cloudy
-77001,Houston,Texas,2026-12-23,66.7,45.0,Sunny
-77001,Houston,Texas,2026-12-24,51.5,42.0,Sunny
-77001,Houston,Texas,2026-12-25,60.8,41.0,Sunny
-85001,Phoenix,Arizona,2026-12-23,52.2,40.4,Sunny
-85001,Phoenix,Arizona,2026-12-24,53.4,37.4,Sunny
-85001,Phoenix,Arizona,2026-12-25,60.7,39.3,Sunny
-19101,Philadelphia,Pennsylvania,2026-12-23,61.1,38.1,Patchy rain nearby
-19101,Philadelphia,Pennsylvania,2026-12-24,64.1,47.7,Light rain shower
-19101,Philadelphia,Pennsylvania,2026-12-25,45.3,32.4,Sunny
-78201,San Antonio,Texas,2026-12-23,60.8,43.5,Sunny
-78201,San Antonio,Texas,2026-12-24,56.1,39.4,Sunny
-78201,San Antonio,Texas,2026-12-25,61.3,37.0,Sunny
-92101,San Diego,California,2026-12-23,61.4,43.2,Sunny
-92101,San Diego,California,2026-12-24,64.5,43.0,Sunny
-92101,San Diego,California,2026-12-25,64.3,45.9,Sunny
-75201,Dallas,Texas,2026-12-23,63.6,39.3,Sunny
-75201,Dallas,Texas,2026-12-24,46.9,34.9,Sunny
-75201,Dallas,Texas,2026-12-25,60.3,38.0,Sunny
-95101,San Jose,California,2026-12-23,53.7,36.7,Sunny
-95101,San Jose,California,2026-12-24,55.6,43.0,Overcast
-95101,San Jose,California,2026-12-25,56.2,45.0,Sunny
-78701,Austin,Texas,2026-12-23,59.6,42.7,Sunny
-78701,Austin,Texas,2026-12-24,54.5,36.3,Sunny
-78701,Austin,Texas,2026-12-25,61.6,36.4,Sunny
-32099,Jacksonville,Florida,2026-12-23,74.2,65.6,Light rain shower
-32099,Jacksonville,Florida,2026-12-24,71.3,47.6,Light rain
-32099,Jacksonville,Florida,2026-12-25,49.9,39.4,Cloudy
-43215,Columbus,Ohio,2026-12-23,59.1,46.4,Light drizzle
-43215,Columbus,Ohio,2026-12-24,59.4,28.7,Partly Cloudy
-43215,Columbus,Ohio,2026-12-25,34.4,26.7,Partly Cloudy
-46201,Indianapolis,Indiana,2026-12-23,56.9,47.1,Light rain shower
-46201,Indianapolis,Indiana,2026-12-24,42.2,26.9,Light freezing rain
-46201,Indianapolis,Indiana,2026-12-25,36.4,23.8,Sunny
-94102,San Francisco,California,2026-12-23,52.6,41.6,Overcast
-94102,San Francisco,California,2026-12-24,54.8,44.7,Overcast
-94102,San Francisco,California,2026-12-25,53.4,46.8,Partly Cloudy
-28201,Charlotte,North Carolina,2026-12-23,63.3,49.9,Light rain shower
-28201,Charlotte,North Carolina,2026-12-24,64.3,40.1,Light rain
-28201,Charlotte,North Carolina,2026-12-25,43.2,31.6,Sunny
-80201,Denver,Colorado,2026-12-23,22.9,15.0,Light freezing rain
-80201,Denver,Colorado,2026-12-24,38.4,14.8,Sunny
-80201,Denver,Colorado,2026-12-25,47.9,31.2,Cloudy
-20001,Washington,District of Columbia,2026-12-23,63.6,40.7,Overcast
-20001,Washington,District of Columbia,2026-12-24,67.2,41.0,Light rain
-20001,Washington,District of Columbia,2026-12-25,39.7,29.9,Sunny
+90045,Los Angeles,California,2026-12-24,62.6,44.6,Sunny
+90045,Los Angeles,California,2026-12-25,63.1,45.4,Sunny
+90045,Los Angeles,California,2026-12-26,67.8,48.9,Sunny
+10001,New York,New York,2026-12-24,61.3,53.7,Light rain
+10001,New York,New York,2026-12-25,50.6,33.7,Sunny
+10001,New York,New York,2026-12-26,43.8,31.7,Sunny
+60601,Chicago,Illinois,2026-12-24,27.7,22.7,Blowing snow
+60601,Chicago,Illinois,2026-12-25,35.7,22.4,Cloudy
+60601,Chicago,Illinois,2026-12-26,41.2,34.9,Overcast
+98101,Seattle,Washington,2026-12-24,43.9,40.6,Light rain
+98101,Seattle,Washington,2026-12-25,45.8,37.9,Patchy rain nearby
+98101,Seattle,Washington,2026-12-26,45.3,37.7,Light drizzle
+33101,Miami,Florida,2026-12-24,82.7,75.4,Patchy rain nearby
+33101,Miami,Florida,2026-12-25,71.9,57.6,Overcast
+33101,Miami,Florida,2026-12-26,74.0,58.5,Overcast
+77001,Houston,Texas,2026-12-24,50.3,40.8,Sunny
+77001,Houston,Texas,2026-12-25,59.4,40.2,Sunny
+77001,Houston,Texas,2026-12-26,68.2,52.5,Sunny
+85001,Phoenix,Arizona,2026-12-24,53.6,36.8,Sunny
+85001,Phoenix,Arizona,2026-12-25,60.7,38.9,Sunny
+85001,Phoenix,Arizona,2026-12-26,65.5,42.8,Sunny
+19101,Philadelphia,Pennsylvania,2026-12-24,63.9,46.5,Light drizzle
+19101,Philadelphia,Pennsylvania,2026-12-25,44.4,33.3,Sunny
+19101,Philadelphia,Pennsylvania,2026-12-26,45.5,31.3,Sunny
+78201,San Antonio,Texas,2026-12-24,56.2,35.5,Sunny
+78201,San Antonio,Texas,2026-12-25,60.1,36.3,Sunny
+78201,San Antonio,Texas,2026-12-26,69.8,46.1,Sunny
+92101,San Diego,California,2026-12-24,65.4,42.7,Sunny
+92101,San Diego,California,2026-12-25,64.8,46.4,Sunny
+92101,San Diego,California,2026-12-26,71.2,46.8,Sunny
+75201,Dallas,Texas,2026-12-24,45.1,33.4,Sunny
+75201,Dallas,Texas,2026-12-25,59.3,37.2,Sunny
+75201,Dallas,Texas,2026-12-26,64.7,47.9,Sunny
+95101,San Jose,California,2026-12-24,57.1,41.8,Overcast
+95101,San Jose,California,2026-12-25,57.8,47.4,Sunny
+95101,San Jose,California,2026-12-26,57.2,45.6,Light rain shower
+78701,Austin,Texas,2026-12-24,55.3,35.3,Sunny
+78701,Austin,Texas,2026-12-25,60.2,36.1,Sunny
+78701,Austin,Texas,2026-12-26,70.4,48.4,Sunny
+32099,Jacksonville,Florida,2026-12-24,71.8,47.6,Light rain
+32099,Jacksonville,Florida,2026-12-25,49.2,39.9,Overcast
+32099,Jacksonville,Florida,2026-12-26,61.1,38.5,Sunny
+43215,Columbus,Ohio,2026-12-24,57.3,28.7,Partly Cloudy
+43215,Columbus,Ohio,2026-12-25,34.3,27.0,Partly Cloudy
+43215,Columbus,Ohio,2026-12-26,44.9,31.4,Cloudy
+46201,Indianapolis,Indiana,2026-12-24,38.2,26.0,Overcast
+46201,Indianapolis,Indiana,2026-12-25,35.7,24.6,Sunny
+46201,Indianapolis,Indiana,2026-12-26,44.5,33.8,Overcast
+94102,San Francisco,California,2026-12-24,55.7,44.4,Overcast
+94102,San Francisco,California,2026-12-25,55.0,49.0,Cloudy
+94102,San Francisco,California,2026-12-26,57.7,48.4,Light rain
+28201,Charlotte,North Carolina,2026-12-24,64.1,42.7,Light drizzle
+28201,Charlotte,North Carolina,2026-12-25,42.9,31.6,Sunny
+28201,Charlotte,North Carolina,2026-12-26,47.8,30.4,Overcast
+80201,Denver,Colorado,2026-12-24,38.3,15.0,Sunny
+80201,Denver,Colorado,2026-12-25,48.9,30.6,Cloudy
+80201,Denver,Colorado,2026-12-26,41.7,28.8,Sunny
+20001,Washington,District of Columbia,2026-12-24,66.5,39.8,Light rain
+20001,Washington,District of Columbia,2026-12-25,39.9,30.4,Sunny
+20001,Washington,District of Columbia,2026-12-26,46.4,28.1,Sunny
